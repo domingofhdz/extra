@@ -1,11 +1,6 @@
-from flask import Flask, render_template, send_from_directory, url_for
+from flask import Flask, render_template, send_from_directory
 
 app = Flask(__name__)
-
-url_for('static', filename='favicon-512x512.png')
-url_for('static', filename='favicon-maskable.png')
-url_for('static', filename='favicon.png')
-url_for('static', filename='favicon.ico')
 
 @app.route('/')
 def index():
