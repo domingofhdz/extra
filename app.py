@@ -22,10 +22,10 @@ def manifest():
         mimetype='application/manifest+json'
     )
 
-@app.route('/sw.js')
+@app.route('/pwa-sw.js')
 def sw():
     return send_from_directory(
         app.static_folder, 
-        'sw.js', 
+        'pwa-sw.js', 
         mimetype='application/javascript'
     )
